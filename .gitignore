@@ -1,0 +1,25 @@
+# Chrome extension build files
+*.crx
+*.pem
+
+# Node modules (if you add build tools later)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+

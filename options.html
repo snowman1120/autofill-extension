@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - Job Application Autofill</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Job Application Autofill Settings</h1>
+      <p>Manage your resume data and application preferences</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="resume">Resume Data</button>
+      <button class="tab-btn" data-tab="settings">Preferences</button>
+    </div>
+
+    <!-- Resume Data Tab -->
+    <div id="resumeTab" class="tab-content active">
+      <div class="section">
+        <h2>Personal Information</h2>
+        
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="John Doe">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="John">
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Doe">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="john.doe@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" placeholder="+1 (555) 123-4567">
+        </div>
+
+        <div class="form-group">
+          <label for="pronouns">Pronouns (Optional)</label>
+          <input type="text" id="pronouns" placeholder="e.g., He/him, She/her, They/them">
+          <p class="help-text" style="font-size: 0.85em; margin-top: 0.25em; color: #666;">Will be used to match checkbox/radio options on forms</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Address</h2>
+        
+        <div class="form-group">
+          <label for="address">Street Address</label>
+          <input type="text" id="address" placeholder="123 Main St">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" placeholder="New York">
+          </div>
+          <div class="form-group">
+            <label for="state">State</label>
+            <input type="text" id="state" placeholder="NY">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="zipCode">Zip Code</label>
+            <input type="text" id="zipCode" placeholder="10001">
+          </div>
+          <div class="form-group">
+            <label for="country">Country</label>
+            <input type="text" id="country" placeholder="United States">
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Online Presence</h2>
+        
+        <div class="form-group">
+          <label for="linkedin">LinkedIn URL</label>
+          <input type="url" id="linkedin" placeholder="https://linkedin.com/in/johndoe">
+        </div>
+
+        <div class="form-group">
+          <label for="github">GitHub URL</label>
+          <input type="url" id="github" placeholder="https://github.com/johndoe">
+        </div>
+
+        <div class="form-group">
+          <label for="portfolio">Portfolio/Website URL</label>
+          <input type="url" id="portfolio" placeholder="https://johndoe.com">
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Education & Certifications</h2>
+        
+        <div class="form-group">
+          <label for="education">Post-Secondary Education</label>
+          <textarea id="education" rows="4" placeholder="Format: College Name; Degree Obtained (e.g., University of Somewhere; Bachelor of Science)"></textarea>
+          <p class="help-text" style="font-size: 0.85em; margin-top: 0.25em; color: #666;">List all post-secondary education. Format: College Name; Degree Obtained</p>
+        </div>
+
+        <div class="form-group">
+          <label for="certifications">Industry Related Certifications</label>
+          <input type="text" id="certifications" placeholder="e.g., AWS Certified Solutions Architect, PMP">
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Resume Upload</h2>
+        
+        <div class="file-upload-area">
+          <input type="file" id="resumeFile" accept=".pdf,.doc,.docx" style="display: none;">
+          <div class="file-upload-display">
+            <span id="fileName">No file selected</span>
+            <button id="uploadBtn" class="btn-secondary">Choose File</button>
+          </div>
+          <p class="help-text">Upload your resume (PDF, DOC, DOCX). Max 8MB</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Tab -->
+    <div id="settingsTab" class="tab-content">
+      <div class="section">
+        <h2>Application Preferences</h2>
+        
+        <div class="form-group">
+          <label for="workAuthorization">Work Authorization</label>
+          <select id="workAuthorization">
+            <option value="">-- Select --</option>
+            <option value="US Citizen">US Citizen</option>
+            <option value="Green Card Holder">Green Card Holder</option>
+            <option value="Authorized to work">Authorized to work</option>
+            <option value="Yes, I am authorized to work">Yes, I am authorized to work</option>
+            <option value="No, I need sponsorship">No, I need sponsorship</option>
+            <option value="Will need sponsorship in future">Will need sponsorship in future</option>
+          </select>
+          <p class="help-text" style="font-size: 0.85em; margin-top: 0.25em; color: #666;">Can be used for both dropdown and text fields</p>
+        </div>
+
+        <div class="form-group">
+          <label for="relocation">Willing to Relocate?</label>
+          <select id="relocation">
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+            <option value="Maybe">Maybe</option>
+            <option value="Open to discussion">Open to discussion</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="relocationCities">If yes, where would you be open to relocating?</label>
+          <input type="text" id="relocationCities" placeholder="New York, San Francisco, Remote">
+        </div>
+
+        <div class="form-group">
+          <label for="travel">% of Travel Open To</label>
+          <select id="travel">
+            <option value="0%">0% - No travel</option>
+            <option value="25%">25%</option>
+            <option value="50%">50%</option>
+            <option value="75%">75%</option>
+            <option value="100%">100% - Full travel</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="yearsOfExperience">Years of Experience</label>
+          <input type="number" id="yearsOfExperience" placeholder="5" min="0">
+        </div>
+
+        <div class="form-group">
+          <label for="salary">Expected Salary (Optional)</label>
+          <input type="text" id="salary" placeholder="$100,000 or Negotiable">
+        </div>
+
+        <div class="form-group">
+          <label for="noticePeriod">Notice Period / Availability</label>
+          <input type="text" id="noticePeriod" placeholder="2 weeks" value="2 weeks">
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="acknowledgment" value="true">
+            <span>Auto-check acknowledgment/consent checkboxes (policy, terms, etc.)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Demographic Information (EEO)</h2>
+        <p class="help-text" style="font-size: 0.9em; margin-bottom: 1em; color: #666;">Optional - Used for Equal Employment Opportunity compliance</p>
+        
+        <div class="form-group">
+          <label for="gender">Gender Identity</label>
+          <select id="gender">
+            <option value="">-- Select --</option>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+            <option value="Non-binary">Non-binary</option>
+            <option value="I do not wish to self-identify">I do not wish to self-identify</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ethnicity">Ethnicity (Select all that apply, comma-separated)</label>
+          <input type="text" id="ethnicity" placeholder="e.g., Asian, White / Caucasian">
+          <p class="help-text" style="font-size: 0.85em; margin-top: 0.25em; color: #666;">Common options: White/Caucasian, Hispanic/Latino, Black/African American, Asian, Native Hawaiian/Pacific Islander, Native American, Middle Eastern/North African, Other</p>
+        </div>
+
+        <div class="form-group">
+          <label for="veteranStatus">Veteran Status</label>
+          <select id="veteranStatus">
+            <option value="">-- Select --</option>
+            <option value="I am a protected veteran">I am a protected veteran</option>
+            <option value="I am not a protected veteran">I am not a protected veteran</option>
+            <option value="I do not wish to self-identify">I do not wish to self-identify</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="disability">Disability Status</label>
+          <select id="disability">
+            <option value="">-- Select --</option>
+            <option value="Yes, I Have A Disability, Or Have A History/Record Of Having A Disability">Yes, I Have A Disability, Or Have A History/Record Of Having A Disability</option>
+            <option value="No, I Don't Have A Disability, Or A History/Record Of Having A Disability">No, I Don't Have A Disability, Or A History/Record Of Having A Disability</option>
+            <option value="I do not wish to self-identify">I do not wish to self-identify</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>AI Settings (Google AI Studio)</h2>
+        <p class="help-text" style="font-size: 0.9em; margin-bottom: 1em; color: #666;">Optional - Uses AI to intelligently match form fields. Get your API key from <a href="https://aistudio.google.com/apikey" target="_blank">Google AI Studio</a></p>
+        
+        <div class="form-group">
+          <label for="geminiApiKey">Google AI Studio API Key</label>
+          <input type="password" id="geminiApiKey" placeholder="Enter your API key">
+          <p class="help-text" style="font-size: 0.85em; margin-top: 0.25em; color: #666;">Leave empty to use pattern matching only. AI matching provides better accuracy for unusual field labels.</p>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="useAI" checked>
+            <span>Use AI for intelligent field matching</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Auto-fill Options</h2>
+        
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="autoFill">
+            <span>Automatically fill forms when I visit job application pages</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="saveBtn" class="btn-primary">Save All Changes</button>
+      <button id="clearBtn" class="btn-secondary">Clear All Data</button>
+    </div>
+
+    <div id="saveStatus" class="save-status"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
+

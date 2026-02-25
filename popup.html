@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Autofill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Job Application Autofill</h1>
+    </header>
+
+    <div class="section">
+      <div class="info-card">
+        <div class="icon-circle">+</div>
+        <p>Add your resume and settings to automatically fill job applications</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <button id="autofillBtn" class="btn-primary">Autofill</button>
+      <div id="creditsInfo" class="credits">Unlimited Credits</div>
+    </div>
+
+    <div class="section">
+      <h3>Resume</h3>
+      <div class="resume-card">
+        <div class="resume-info">
+          <span class="resume-icon">📄</span>
+          <span id="resumeName">No resume uploaded</span>
+        </div>
+        <button id="changeResumeBtn" class="btn-secondary">Change</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="progress-info">
+        <span id="progressText">0 out of 0 required fields filled</span>
+        <span id="progressPercent">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Required Fields</h3>
+      <div id="requiredFields" class="fields-list">
+        <div class="field-item">
+          <span class="checkmark">✓</span>
+          <span>Loading...</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <button id="settingsBtn" class="btn-link">Settings</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
